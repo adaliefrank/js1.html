@@ -14,10 +14,15 @@
   
 <h3>This is a sample JavasScript and HTML document</h3>
 
-<p> What is your Name? <input ="firstname"> 
-<button> Enter </button>
+<p> What is your Name? <input id="firstname"> <br>
+<button onclick="fname()"> Enter </button>
 </p>
   <script>
+  function fname() {
+let a = document.getElementById("firstname").value;
+    window.alert(a);
+    
+  }
 
     
   </script>
